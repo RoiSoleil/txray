@@ -1,5 +1,9 @@
 # <img src="docs/logo.png" width="40" align="top" alt=""> TxRay : look into the live transaction of a debugged Java application with DBeaver.
 
+<!-- bmc-badge:start -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/heliosgillr)
+<!-- bmc-badge:end -->
+
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/RoiSoleil/txray/build.yml)](https://github.com/RoiSoleil/txray/actions/workflows/build.yml)
 [![codecov](https://codecov.io/gh/RoiSoleil/txray/branch/main/graph/badge.svg)](https://codecov.io/gh/RoiSoleil/txray)
 [![GitHub](https://img.shields.io/github/license/RoiSoleil/txray)](LICENSE)
